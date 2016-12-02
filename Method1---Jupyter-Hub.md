@@ -26,3 +26,5 @@ The right notebooks and files will be automatically copied to your notebook fold
 <xcams> ~/notebooks/<project>
 ```
 ![IPTS_16259](https://github.com/JeanBilheux/IPTS_screenshots/blob/master/IPTS_16259/notebook_ipts_16259.png)
+
+In this example, <project> is IPTS_16259 !
